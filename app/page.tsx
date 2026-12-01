@@ -312,7 +312,7 @@ export default function Home() {
         </div>
 
         <div className="mx-auto mt-12 max-w-7xl border-t border-white/15 pt-6 text-xs text-[#B9A28A]">
-          © {new Date().getFullYear()} Cedar Root Web Designs. All rights reserved.
+          © 2026 Cedar Root Web Designs. All rights reserved.
         </div>
       </footer>
     </main>
